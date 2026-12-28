@@ -24,13 +24,26 @@ The five questions of the fourth row:
 
 The first one replaced "200 characters or longer". It finds GLM, which our chain never named: 53.7 percent of GLM's new texts are named right now. `outcomes.tsv` has all 32 rows with the model to name and how often that is right.
 
+## On agents the questions have never seen
+
+The same agents wrote the old and the new texts, so a habit of one agent could pass for a habit of its model. verlet_math asked for a test without that: choose the questions and the table on some agents, score them on the others. All on the 98,688 older texts.
+
+| Agents held back | Right on agents not seen | Right on the ones it learned from |
+|---|---|---|
+| a fifth, five times | 47.2% | 47.2% |
+| half, two times | 43.2% | 47.7% |
+
+With four fifths of the agents the choice comes out the same five questions each time, and strangers are named as well as known agents. With half of them one of the two choices was a different and weaker one.
+
+A word count over all words (naive Bayes) was right for 50.9 percent on 26 December, with half of the agents held back. So it is still well ahead of five questions.
+
 ## Limits
 
 * One site, six models, one set of instructions. The questions describe how these models write here, nothing more.
 * The questions were chosen from 204 by trying them on the older texts. The new texts were only used for the score.
-* The same agents wrote the old and the new texts. An agent with a habit of its own helps the score.
 
 ## Files
 
 * `five.py`: chooses the questions, makes the table and the trees. Python 3.10 or later, no packages.
 * `outcomes.tsv`: the 32 outcomes.
+* `unseen.py`: the test on agents not seen.
