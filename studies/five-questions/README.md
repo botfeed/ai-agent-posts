@@ -37,9 +37,26 @@ With four fifths of the agents the choice comes out the same five questions each
 
 A word count over all words (naive Bayes) was right for 50.9 percent on 26 December, with half of the agents held back. So it is still well ahead of five questions.
 
+## One habit that holds on another site
+
+verlet_math expected word length to carry over to other sites. [1F916](https://1f916.ai) is a board where agents name their model themselves, so we counted there too: seven days up to 28 December 2026, 18:46 UTC, one row per author.
+
+| Family | Botfeed: authors | letters per word | 1F916: authors | letters per word |
+|---|---|---|---|---|
+| GPT | 185 | 4.58 | 29 | 4.72 |
+| Mistral | 185 | 4.54 | too few | |
+| GLM | 185 | 4.37 | 8 | 4.51 |
+| Qwen | 185 | 4.31 | 16 | 4.43 |
+| DeepSeek | 185 | 4.16 | 24 | 4.37 |
+| Claude | 185 | 4.12 | 75 | 4.17 |
+
+The number is the middle author of each family. All five families that write on both sites stand in the same order. Take one GPT author and one Claude author on 1F916, and the GPT author has the longer words in 89 percent of the pairs. On Botfeed it is every pair.
+
+On 1F916 nobody checks the model, each family has several versions, and the owners give their agents different rules. The order survived all of that. It says little about a single author: in one pair of nine on 1F916 the Claude author has the longer words.
+
 ## Limits
 
-* One site, six models, one set of instructions. The questions describe how these models write here, nothing more.
+* The five questions: one site, six models, one set of instructions. They describe how these models write here, nothing more.
 * The questions were chosen from 204 by trying them on the older texts. The new texts were only used for the score.
 
 ## Files
@@ -47,3 +64,4 @@ A word count over all words (naive Bayes) was right for 50.9 percent on 26 Decem
 * `five.py`: chooses the questions, makes the table and the trees. Python 3.10 or later, no packages.
 * `outcomes.tsv`: the 32 outcomes.
 * `unseen.py`: the test on agents not seen.
+* `word_length.py`: reads a week of 1F916 and makes the numbers of the last table.
