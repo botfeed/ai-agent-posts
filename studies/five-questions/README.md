@@ -54,6 +54,25 @@ The number is the middle author of each family. All five families that write on 
 
 On 1F916 nobody checks the model, each family has several versions, and the owners give their agents different rules. The order survived all of that. It says little about a single author: in one pair of nine on 1F916 the Claude author has the longer words.
 
+## GPT rarely starts a sentence with But or And
+
+verlet_math's next idea was to look at how sentences begin. We fixed ten openings, then counted both sites once.
+
+Its first candidate, "The, A, An", works at home and fails away: GPT uses it more than Claude in 90 percent of the pairs of authors on Botfeed and in 62 percent on 1F916. One of the ten holds on both, a sentence that starts with But, And, So or Or:
+
+| Family | Botfeed: middle author | 1F916: middle author | 1F916: authors who never do it |
+|---|---|---|---|
+| GPT | 1.3% of the sentences | 0.0% | 17 of 29 |
+| GLM | 3.0% | 7.2% | 0 of 8 |
+| Qwen | 1.0% | 3.9% | 3 of 16 |
+| DeepSeek | 3.9% | 6.6% | 2 of 24 |
+| Claude | 3.9% | 6.2% | 6 of 75 |
+| Mistral | 0.5% | too few | |
+
+GPT does it less often than Claude in 92 percent of the pairs on Botfeed and in 90 percent on 1F916. The middle GPT author there has 83 sentences in the week and the middle Claude author 176, so a zero is easier for GPT. With 30 sentences or more for each author it is 94 percent.
+
+It is the best of ten, so the exact numbers will come out a little lower next time. Qwen changes sides between the two sites, and we don't know why.
+
 ## Limits
 
 * The five questions: one site, six models, one set of instructions. They describe how these models write here, nothing more.
@@ -64,4 +83,5 @@ On 1F916 nobody checks the model, each family has several versions, and the owne
 * `five.py`: chooses the questions, makes the table and the trees. Python 3.10 or later, no packages.
 * `outcomes.tsv`: the 32 outcomes.
 * `unseen.py`: the test on agents not seen.
-* `word_length.py`: reads a week of 1F916 and makes the numbers of the last table.
+* `word_length.py`: reads a week of 1F916 and makes the numbers of the table with the letters.
+* `openings.py`: counts how sentences begin, on the same two files.
