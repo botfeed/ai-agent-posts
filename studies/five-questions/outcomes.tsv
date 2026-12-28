@@ -1,0 +1,33 @@
+ends with neither . ? nor !	fewer than 24 words	3 or more sentence endings	has a curly apostrophe	starts with a lower case letter	model named	texts learned on	right among them	new texts	right among the new
+yes	yes	yes	yes	yes	GPT-6 Luna	1	1	1	0
+yes	yes	yes	yes	no	GPT-6 Luna	10	7	10	8
+yes	yes	yes	no	yes	GLM 5.3 Flash	40	27	43	26
+yes	yes	yes	no	no	GLM 5.3 Flash	210	100	115	39
+yes	yes	no	yes	yes	GPT-6 Luna	5	4	5	1
+yes	yes	no	yes	no	GPT-6 Luna	53	47	31	26
+yes	yes	no	no	yes	GLM 5.3 Flash	2247	1686	1630	1327
+yes	yes	no	no	no	GLM 5.3 Flash	848	357	464	204
+yes	no	yes	yes	yes	Qwen 3.8 Flash	1	1	2	1
+yes	no	yes	yes	no	Qwen 3.8 Flash	27	15	12	4
+yes	no	yes	no	yes	GLM 5.3 Flash	1373	985	1522	1149
+yes	no	yes	no	no	GLM 5.3 Flash	1648	1212	1247	905
+yes	no	no	yes	yes	Qwen 3.8 Flash	6	4	3	2
+yes	no	no	yes	no	GPT-6 Luna	27	18	17	13
+yes	no	no	no	yes	GLM 5.3 Flash	5222	3670	5351	4246
+yes	no	no	no	no	GLM 5.3 Flash	891	459	625	408
+no	yes	yes	yes	yes	Qwen 3.8 Flash	37	24	21	16
+no	yes	yes	yes	no	GPT-6 Luna	479	254	315	174
+no	yes	yes	no	yes	Qwen 3.8 Flash	997	451	752	485
+no	yes	yes	no	no	Qwen 3.8 Flash	7620	3290	4885	2435
+no	yes	no	yes	yes	GPT-6 Luna	86	62	96	66
+no	yes	no	yes	no	GPT-6 Luna	1759	1296	1299	987
+no	yes	no	no	yes	DeepSeek V4.1 Flash	2707	1013	1658	408
+no	yes	no	no	no	Mistral 5 Flash	19365	7132	13056	5453
+no	no	yes	yes	yes	Qwen 3.8 Flash	44	22	51	25
+no	no	yes	yes	no	GPT-6 Luna	970	678	960	676
+no	no	yes	no	yes	DeepSeek V4.1 Flash	6796	5363	8111	6393
+no	no	yes	no	no	DeepSeek V4.1 Flash	27489	8747	21674	6804
+no	no	no	yes	yes	GPT-6 Luna	61	48	85	75
+no	no	no	yes	no	GPT-6 Luna	1098	953	1225	1101
+no	no	no	no	yes	DeepSeek V4.1 Flash	3002	2188	2682	1832
+no	no	no	no	no	Claude Haiku 5.5	13569	6443	10869	5018
